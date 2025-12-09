@@ -1,0 +1,359 @@
+.confirmacion {
+  min-height: calc(100vh - 80px);
+  background: var(--gray-100);
+  padding: var(--spacing-xl) 0;
+}
+
+.confirmacion-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+.confirmacion-container > h1 {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.confirmacion-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Resumen Pedido */
+.resumen-pedido {
+  background: var(--white);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.resumen-pedido h2 {
+  margin-bottom: var(--spacing-lg);
+  font-size: 1.5rem;
+}
+
+.resumen-item {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-sm) 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.resumen-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+  border-top: 2px solid var(--gray-400);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.pago-split {
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--gray-300);
+}
+
+.pago-split-item {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-sm) 0;
+  color: var(--text-medium);
+}
+
+.pago-split-item strong {
+  color: var(--primary-color);
+}
+
+/* Métodos de Pago */
+.metodos-pago {
+  background: var(--white);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.metodos-pago h2 {
+  margin-bottom: var(--spacing-md);
+}
+
+.pago-note {
+  color: var(--text-medium);
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-md);
+  background: var(--accent-color);
+  border-radius: var(--radius-md);
+}
+
+.pago-opciones {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+.pago-opcion {
+  padding: var(--spacing-lg);
+  border: 2px solid var(--gray-300);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.pago-opcion:hover {
+  border-color: var(--primary-color);
+  background: var(--accent-color);
+}
+
+.pago-opcion.selected {
+  border-color: var(--primary-color);
+  background: var(--primary-light);
+}
+
+.pago-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-sm);
+}
+
+.pago-icon {
+  font-size: 2rem;
+}
+
+.pago-nombre {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.pago-descripcion {
+  color: var(--text-medium);
+  margin-left: 52px;
+}
+
+/* Instrucciones de Pago */
+.pago-instrucciones {
+  background: var(--gray-100);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  margin-top: var(--spacing-lg);
+}
+
+.instrucciones-content h3 {
+  margin-bottom: var(--spacing-lg);
+}
+
+.amount-to-pay {
+  font-size: 1.25rem;
+  text-align: center;
+  padding: var(--spacing-md);
+  background: var(--white);
+  border-radius: var(--radius-md);
+  margin: var(--spacing-lg) 0;
+}
+
+.amount-to-pay strong {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+}
+
+.secure-note {
+  text-align: center;
+  color: var(--text-medium);
+  font-size: 0.875rem;
+  margin-top: var(--spacing-md);
+}
+
+/* Info de pago (Bizum, Transferencia) */
+.bizum-info,
+.transferencia-info {
+  margin: var(--spacing-lg) 0;
+}
+
+.copy-field {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.copy-field input {
+  flex: 1;
+  padding: var(--spacing-md);
+  border: 2px solid var(--gray-300);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  background: var(--white);
+}
+
+.copy-field button {
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--secondary-color);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-weight: 600;
+  transition: background var(--transition-fast);
+}
+
+.copy-field button:hover {
+  background: var(--secondary-dark);
+}
+
+.instrucciones-pasos {
+  margin: var(--spacing-xl) 0;
+}
+
+.instrucciones-pasos h4 {
+  margin-bottom: var(--spacing-md);
+}
+
+.instrucciones-pasos ol {
+  padding-left: var(--spacing-xl);
+  line-height: 2;
+}
+
+.instrucciones-pasos ol li {
+  margin-bottom: var(--spacing-sm);
+}
+
+.selecciona-metodo {
+  text-align: center;
+  padding: var(--spacing-xxl);
+  color: var(--text-medium);
+}
+
+/* Ayuda */
+.ayuda-pago {
+  background: var(--white);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.ayuda-pago h3 {
+  margin-bottom: var(--spacing-md);
+}
+
+.ayuda-contactos {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+  flex-wrap: wrap;
+}
+
+.ayuda-link {
+  padding: var(--spacing-md) var(--spacing-lg);
+  background: var(--gray-100);
+  border-radius: var(--radius-md);
+  color: var(--text-dark);
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.ayuda-link:hover {
+  background: var(--primary-color);
+  color: var(--white);
+}
+
+/* Success Page */
+.success-container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: var(--white);
+  padding: var(--spacing-xxl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+}
+
+.success-icon {
+  font-size: 5rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+.success-container h1 {
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-md);
+}
+
+.success-message {
+  font-size: 1.125rem;
+  color: var(--text-medium);
+  margin-bottom: var(--spacing-xl);
+  line-height: 1.8;
+}
+
+.pedido-numero {
+  background: var(--gray-100);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  margin: var(--spacing-xl) 0;
+}
+
+.pedido-numero h2 {
+  color: var(--primary-color);
+  font-family: monospace;
+  margin-top: var(--spacing-sm);
+}
+
+.next-steps {
+  text-align: left;
+  margin: var(--spacing-xl) 0;
+  padding: var(--spacing-xl);
+  background: var(--accent-color);
+  border-radius: var(--radius-lg);
+}
+
+.next-steps h3 {
+  margin-bottom: var(--spacing-md);
+  text-align: center;
+}
+
+.next-steps ol {
+  padding-left: var(--spacing-xl);
+  line-height: 2;
+}
+
+.next-steps ol li {
+  margin-bottom: var(--spacing-md);
+}
+
+.success-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+  margin-top: var(--spacing-xl);
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .confirmacion-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .resumen-pedido {
+    position: static;
+  }
+  
+  .success-actions {
+    flex-direction: column;
+  }
+  
+  .success-actions .btn {
+    width: 100%;
+  }
+  
+  .ayuda-contactos {
+    flex-direction: column;
+  }
+}
